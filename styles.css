@@ -40,6 +40,17 @@ a {
   text-decoration: none;
 }
 
+/* Feed post styles */
+.feed-posts {
+  display: flex;
+  justify-content: center;
+}
+
+.post-card__image img {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
 .page {
   position: relative;
   overflow-x: hidden;
